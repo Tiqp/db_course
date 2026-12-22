@@ -1,0 +1,2 @@
+DROP DATABASE IF EXISTS vet_clinic WITH (FORCE);
+CREATE DATABASE vet_clinic;
